@@ -244,5 +244,20 @@ Modeling in Bioacoustics.* arXiv:2505.03071.
 
 ## Citation
 
-If you use SeaSwipe in your research, please cite the accompanying paper. *(BibTeX
-to be added on publication.)*
+If you use SeaSwipe in your research, please cite the accompanying paper:
+
+> Varini, F., Kamau-Weng, J., Kravetz, M., Guan, E., Weinnig, A., Acosta, K., Frühe, L.,
+> Rodrigue, M., Rodrigues, Y. K., & Pieribone, V. A. (2026). SeaSwipe: Rapid, open-set
+> taxa counting from imagery by specialising foundation detectors with agile modelling.
+> *Methods in Ecology and Evolution*. https://doi.org/10.1111/2041-210x.70459
+
+```bibtex
+@article{varini2026seaswipe,
+  title   = {SeaSwipe: Rapid, open-set taxa counting from imagery by specialising foundation detectors with agile modelling},
+  author  = {Varini, Filippo and Kamau-Weng, Jeriyla and Kravetz, Matt and Guan, Eric and Weinnig, Alexis and Acosta, Kailani and Fr{\"u}he, Larissa and Rodrigue, Mattie and Rodrigues, Yara Katia and Pieribone, Vincent Allen},
+  journal = {Methods in Ecology and Evolution},
+  year    = {2026},
+  doi     = {10.1111/2041-210x.70459},
+  url     = {https://doi.org/10.1111/2041-210x.70459}
+}
+```
